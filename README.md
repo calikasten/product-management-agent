@@ -1,5 +1,5 @@
 # Product Management Agent
-Instructions and prompts for using an agent as an autonomous partner for product management work. Last Updated 11/12/2026. 
+Instructions and prompts for using an agent as an autonomous partner for product management work. Last Updated 12/08/2026. 
 
 For more information on how to effectively use these prompt files and set up agents, see [LLM Context 101](https://github.com/calikasten/agents/blob/main/README.md#llm-context-101) and [Set Up](https://github.com/calikasten/agents/blob/main/README.md#setup).
 
@@ -100,6 +100,10 @@ Summarizes weekly sprint progress by analyzing Jira tickets to highlight shipped
 
 [Release Notes](https://github.com/calikasten/product-management-agent/blob/main/Skills/Release%20Notes.md) <br>
 Creates clear, non-technical release notes by analyzing shipped Jira tickets and translating recent features and fixes into concise explanations of workflow changes and user benefits.
+
+## Measurement & Analytics
+
+- [Product Analytics Usage Report](https://github.com/calikasten/product-management-agent/blob/main/Skills/Product%20Analytics%20Usage%20Report.md): Builds a rolling 6-week usage table showing how much time each customer account spends in a product (or one area of it) week by week, joined with a setup or onboarding metric, using the Pendo MCP server. Use when the user asks for weekly usage stats, account engagement, which customers are logging in, or a usage report for a set of accounts.
 
 ---
 # LLM Context 101
